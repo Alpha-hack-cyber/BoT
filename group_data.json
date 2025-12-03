@@ -1,0 +1,324 @@
+{
+  "creator_story_views": {
+    "8477273540": {
+      "count": 5,
+      "last_view": "2025-12-01 12:18:35.958050+00:00",
+      "username": "CrScul"
+    },
+    "7329489452": {
+      "count": 1,
+      "last_view": "2025-11-28 16:55:51.215711+00:00",
+      "username": "TL_KARA"
+    }
+  },
+  "-1003498256878": {
+    "warns": {},
+    "muted": {},
+    "blacklist": [],
+    "whitelist": [],
+    "locked": false,
+    "locks": {
+      "emoji": false,
+      "photo": false,
+      "video": false,
+      "file": false,
+      "poll": false,
+      "location": false,
+      "audio": false,
+      "music": false
+    },
+    "filters": {
+      "link": true,
+      "spam": true,
+      "porn": true,
+      "insult": true,
+      "member_theft": false,
+      "forward": false
+    },
+    "rules": "❌ قوانینی تنظیم نشده است",
+    "welcome": "👋 سلام {name}!",
+    "members_profile": {
+      "8477273540": {
+        "name": "Mr. SCUL",
+        "username": "CrScul",
+        "join_date": "2025/11/29"
+      }
+    },
+    "daily_stats": {
+      "messages": {
+        "8477273540": 2
+      },
+      "gifs": {},
+      "stickers": {},
+      "files": {},
+      "videos": {},
+      "music": {},
+      "date": "2025-11-29"
+    },
+    "invites": {},
+    "message_ids": [
+      23,
+      33
+    ],
+    "specific_locks": {
+      "link": true,
+      "hashtag": true,
+      "username": true,
+      "persian": false,
+      "english": false,
+      "telegram": true,
+      "text": false,
+      "profanity": true,
+      "emoji": false,
+      "glass_button": false,
+      "video": false,
+      "photo": false,
+      "document": false,
+      "audio": false,
+      "sticker": false,
+      "animation": false,
+      "contact": false,
+      "location": false,
+      "animated_sticker": false,
+      "voice": false,
+      "video_note": false,
+      "pin": false,
+      "command": false,
+      "creator": false,
+      "new_member": false,
+      "spoiler": false,
+      "reply": false,
+      "external_reply": false,
+      "story": false,
+      "poll": false,
+      "gif": false
+    },
+    "user_timestamps": {},
+    "bot_started": true,
+    "left_admins": {},
+    "user_xp": {
+      "8477273540": 2
+    },
+    "user_levels": {
+      "8477273540": 1
+    },
+    "tags": {
+      "مشکل‌ساز": [],
+      "فعال": [],
+      "غیرفعال": [],
+      "بن‌شده": [],
+      "VIP": []
+    },
+    "channel_verified": true,
+    "added_by": 8477273540
+  },
+  "-1003238541049": {
+    "warns": {},
+    "muted": {},
+    "blacklist": [],
+    "whitelist": [],
+    "temporary_bans": {},
+    "locked": false,
+    "locks": {
+      "emoji": false,
+      "photo": false,
+      "video": false,
+      "file": false,
+      "poll": false,
+      "location": false,
+      "audio": false,
+      "music": false
+    },
+    "filters": {
+      "link": true,
+      "spam": true,
+      "porn": true,
+      "insult": true,
+      "member_theft": false,
+      "forward": false
+    },
+    "rules": "❌ قوانینی تنظیم نشده است",
+    "welcome": "👋 سلام {name}!",
+    "members_profile": {},
+    "daily_stats": {
+      "messages": {},
+      "gifs": {},
+      "stickers": {},
+      "files": {},
+      "videos": {},
+      "music": {},
+      "date": "2025-11-30"
+    },
+    "invites": {},
+    "message_ids": [],
+    "specific_locks": {
+      "link": true,
+      "hashtag": true,
+      "username": true,
+      "persian": false,
+      "english": false,
+      "telegram": true,
+      "text": false,
+      "profanity": true,
+      "emoji": false,
+      "glass_button": false,
+      "video": false,
+      "photo": false,
+      "document": false,
+      "audio": false,
+      "sticker": false,
+      "animation": false,
+      "contact": false,
+      "location": false,
+      "animated_sticker": false,
+      "voice": false,
+      "video_note": false,
+      "pin": false,
+      "command": false,
+      "creator": false,
+      "new_member": false,
+      "spoiler": false,
+      "reply": false,
+      "external_reply": false,
+      "story": false,
+      "poll": false,
+      "gif": false
+    },
+    "user_timestamps": {},
+    "bot_started": false,
+    "left_admins": {
+      "8477273540": {
+        "name": "Mr. SCUL",
+        "username": "CrScul",
+        "user_id": 8477273540,
+        "status": "administrator",
+        "left_at": "2025-12-02T13:30:57.913900+00:00"
+      },
+      "7959302176": {
+        "name": "SCUL",
+        "username": "SCULUX",
+        "user_id": 7959302176,
+        "status": "creator",
+        "left_at": "2025-12-01T17:03:36.071017+00:00"
+      }
+    },
+    "user_xp": {},
+    "user_levels": {},
+    "tags": {
+      "مشکل‌ساز": [],
+      "فعال": [],
+      "غیرفعال": [],
+      "بن‌شده": [],
+      "VIP": []
+    }
+  },
+  "-1003411693857": {
+    "warns": {},
+    "muted": {},
+    "blacklist": [],
+    "whitelist": [],
+    "temporary_bans": {},
+    "locked": false,
+    "locks": {
+      "emoji": false,
+      "photo": false,
+      "video": false,
+      "file": false,
+      "poll": false,
+      "location": false,
+      "audio": false,
+      "music": false
+    },
+    "filters": {
+      "link": true,
+      "spam": true,
+      "porn": true,
+      "insult": true,
+      "member_theft": false,
+      "forward": false
+    },
+    "rules": "❌ قوانینی تنظیم نشده است",
+    "welcome": "👋 سلام {name}!",
+    "members_profile": {},
+    "daily_stats": {
+      "messages": {},
+      "gifs": {},
+      "stickers": {},
+      "files": {},
+      "videos": {},
+      "music": {},
+      "date": "2025-12-02"
+    },
+    "invites": {},
+    "message_ids": [],
+    "specific_locks": {
+      "link": true,
+      "hashtag": true,
+      "username": true,
+      "persian": false,
+      "english": false,
+      "telegram": true,
+      "text": false,
+      "profanity": true,
+      "emoji": false,
+      "glass_button": false,
+      "video": false,
+      "photo": false,
+      "document": false,
+      "audio": false,
+      "sticker": false,
+      "animation": false,
+      "contact": false,
+      "location": false,
+      "animated_sticker": false,
+      "voice": false,
+      "video_note": false,
+      "pin": false,
+      "command": false,
+      "creator": false,
+      "new_member": false,
+      "spoiler": false,
+      "reply": false,
+      "external_reply": false,
+      "story": false,
+      "poll": false
+    },
+    "user_timestamps": {},
+    "bot_started": true,
+    "left_admins": {},
+    "user_xp": {},
+    "user_levels": {},
+    "tags": {
+      "مشکل‌ساز": [],
+      "فعال": [],
+      "غیرفعال": [],
+      "بن‌شده": [],
+      "VIP": []
+    },
+    "analytics": {
+      "hourly_activity": {},
+      "message_types": {
+        "text": 0,
+        "photo": 0,
+        "video": 0,
+        "sticker": 0,
+        "gif": 0,
+        "audio": 0,
+        "voice": 0,
+        "file": 0
+      },
+      "user_growth": [],
+      "deletion_stats": {
+        "total_deleted": 0,
+        "daily": {}
+      },
+      "ban_stats": {
+        "total_bans": 0,
+        "total_unbans": 0,
+        "daily": {}
+      },
+      "member_activity": {}
+    },
+    "channel_verified": true
+  }
+}
